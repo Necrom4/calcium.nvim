@@ -4,7 +4,7 @@ end
 vim.g.loaded_calcium = 1
 
 vim.api.nvim_create_user_command("Calcium", function(opts)
-	local mode = "append"
+	local mode = nil
 	local visual = false
 
 	if opts.args and opts.args ~= "" then
