@@ -75,7 +75,7 @@ A powerful [`lua-lib-math`](https://www.lua.org/pil/18.html) in-buffer calculato
 
 ```lua
 -- Calculate the expression in the visual selection and append result
-require("calcium").calculate({ mode = "append", visual = true })
+require("calcium").calculate("append", true)
 
 -- !NOTE: remove `(`q` to close)` once keymap configuration is added to README.
 -- Open (`q` to close) scratchpad buffer to evaluate expressions with live result preview
